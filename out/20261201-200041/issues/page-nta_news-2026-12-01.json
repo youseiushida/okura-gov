@@ -1,0 +1,95 @@
+{
+ "key": "page-nta_news-2026-12-01",
+ "title": "[国税庁] 新着情報（トピックス一覧）：更新",
+ "source": "国税庁の一覧ページ（条件付き取得とテキストの比較）",
+ "detected_on": "2026-12-01",
+ "summary": [
+  "本文のテキストが変わった（足された行 4、消えた行 0）",
+  "監視の語を含む足された行：",
+  "  - 令和８年分 確定申告特集（準備編）ページの更新",
+  "  - 令和８年分確定申告期の確定申告会場のお知らせ"
+ ],
+ "source_urls": [
+  "https://www.nta.go.jp/information/news/index.htm"
+ ],
+ "enforcement": [],
+ "applicable_years": "未確定（リンク先の資料で確かめる）",
+ "layers": [
+  {
+   "layer": "parameters",
+   "name": "判定コア：パラメータ（基準額・率・表。施行日・適用開始日つき）",
+   "checked": false,
+   "hint": ""
+  },
+  {
+   "layer": "formulas",
+   "name": "判定コア：計算式・変数（rules/<モジュール>）",
+   "checked": false,
+   "hint": ""
+  },
+  {
+   "layer": "concepts",
+   "name": "概念辞書（concepts.yaml）",
+   "checked": false,
+   "hint": ""
+  },
+  {
+   "layer": "injection",
+   "name": "注入点（市町村・保険者ごとの値）",
+   "checked": false,
+   "hint": ""
+  },
+  {
+   "layer": "ir",
+   "name": "中間表現（スキーマ）",
+   "checked": false,
+   "hint": ""
+  },
+  {
+   "layer": "records",
+   "name": "記録（記録アダプタ・事実台帳・判断台帳）",
+   "checked": false,
+   "hint": ""
+  },
+  {
+   "layer": "output",
+   "name": "出力の整形（様式の欄の対応表）",
+   "checked": false,
+   "hint": ""
+  }
+ ],
+ "candidates": {
+  "modules": [],
+  "parameters": [],
+  "concepts": [],
+  "files": []
+ },
+ "details": {
+  "added": [
+   "令和8年12月1日",
+   "令和８年分 確定申告特集（準備編）ページの更新",
+   "令和8年12月1日",
+   "令和８年分確定申告期の確定申告会場のお知らせ"
+  ],
+  "removed": [],
+  "keywords": [
+   "所得税",
+   "住民税",
+   "年末調整",
+   "源泉",
+   "確定申告",
+   "扶養",
+   "控除",
+   "改正",
+   "基礎控除",
+   "給与所得",
+   "医療費",
+   "青色申告",
+   "減価償却"
+  ]
+ },
+ "labels": [
+  "通達・案内の変更",
+  "国税庁"
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "checked_on": "2026-11-30",
+ "checked_on": "2026-12-01",
  "law_id": "340M50000040011",
  "revisions": {
   "340M50000040011_20170401_429M60000040016": {
@@ -836,11 +836,11 @@
    "amendment_promulgate_date": "2025-03-31",
    "amendment_scheduled_enforcement_date": null,
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced",
+   "current_revision_status": "PreviousEnforced",
    "law_title": "所得税法施行規則",
    "mission": "New",
    "repeal_status": "None",
-   "updated": "2026-10-01T03:12:58+09:00"
+   "updated": "2026-12-01T00:33:17+09:00"
   },
   "340M50000040011_20261201_508M60000040017": {
    "amendment_enforcement_comment": null,
@@ -850,11 +850,11 @@
    "amendment_promulgate_date": "2026-03-31",
    "amendment_scheduled_enforcement_date": null,
    "amendment_type": "3",
-   "current_revision_status": "UnEnforced",
+   "current_revision_status": "CurrentEnforced",
    "law_title": "所得税法施行規則",
    "mission": "New",
    "repeal_status": "None",
-   "updated": "2026-05-11T09:15:32+09:00"
+   "updated": "2026-12-01T00:33:17+09:00"
   },
   "340M50000040011_20261211_508M60000040017": {
    "amendment_enforcement_comment": null,

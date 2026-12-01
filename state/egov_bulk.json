@@ -1,5 +1,5 @@
 {
- "cursor": "2026-11-29",
+ "cursor": "2026-11-30",
  "days": {
   "2026-11-21": {
    "http_status": 500,
@@ -45,6 +45,11 @@
    "http_status": 500,
    "rows": 0,
    "status": "no_data"
+  },
+  "2026-11-30": {
+   "http_status": 200,
+   "rows": 16,
+   "status": "ok"
   }
  }
 }

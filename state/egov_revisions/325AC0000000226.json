@@ -1,5 +1,5 @@
 {
- "checked_on": "2026-12-01",
+ "checked_on": "2026-12-03",
  "law_id": "325AC0000000226",
  "revisions": {
   "325AC0000000226_20170401_427AC0000000047": {
@@ -3110,6 +3110,20 @@
    "repeal_status": "None",
    "updated": "2026-09-14T11:14:49+09:00"
   },
+  "325AC0000000226_20271201_508AC0000000090": {
+   "amendment_enforcement_comment": "公布の日から起算して一年を超えない範囲内において政令で定める日",
+   "amendment_enforcement_date": "2027-12-01",
+   "amendment_law_num": "令和八年法律第九十号",
+   "amendment_law_title": "商法及び国際海上物品運送法の一部を改正する法律",
+   "amendment_promulgate_date": "2026-12-02",
+   "amendment_scheduled_enforcement_date": "2027-12-01",
+   "amendment_type": "3",
+   "current_revision_status": "UnEnforced",
+   "law_title": "地方税法",
+   "mission": "New",
+   "repeal_status": "None",
+   "updated": "2026-12-02T09:57:50+09:00"
+  },
   "325AC0000000226_20271205_507AC0000000057": {
    "amendment_enforcement_comment": "譲渡担保契約及び所有権留保契約に関する法律（令和七年法律第五十六号）の施行の日",
    "amendment_enforcement_date": "2027-12-05",
@@ -3136,7 +3150,7 @@
    "law_title": "地方税法",
    "mission": "New",
    "repeal_status": "None",
-   "updated": "2026-09-14T13:05:34+09:00"
+   "updated": "2026-12-02T11:09:24+09:00"
   },
   "325AC0000000226_20280401_508AC0000000002": {
    "amendment_enforcement_comment": null,
@@ -3150,7 +3164,7 @@
    "law_title": "地方税法",
    "mission": "New",
    "repeal_status": "None",
-   "updated": "2026-09-14T13:07:47+09:00"
+   "updated": "2026-12-02T12:20:10+09:00"
   },
   "325AC0000000226_20280604_508AC0000000031": {
    "amendment_enforcement_comment": "公布の日から起算して二年を超えない範囲内において政令で定める日",
@@ -3164,7 +3178,7 @@
    "law_title": "地方税法",
    "mission": "New",
    "repeal_status": "None",
-   "updated": "2026-09-14T13:09:39+09:00"
+   "updated": "2026-12-02T13:30:09+09:00"
   },
   "325AC0000000226_20281211_507AC0000000087": {
    "amendment_enforcement_comment": "公布の日から起算して三年を超えない範囲内において政令で定める日",
@@ -3178,7 +3192,7 @@
    "law_title": "地方税法",
    "mission": "New",
    "repeal_status": "None",
-   "updated": "2026-09-14T13:11:35+09:00"
+   "updated": "2026-12-02T14:41:08+09:00"
   },
   "325AC0000000226_20290101_508AC0000000002": {
    "amendment_enforcement_comment": "金融商品取引法及び資金決済に関する法律の一部を改正する法律（令和八年法律第六十四号）の施行の日の属する年の翌々年の一月一日",
@@ -3192,7 +3206,7 @@
    "law_title": "地方税法",
    "mission": "New",
    "repeal_status": "None",
-   "updated": "2026-09-14T14:55:38+09:00"
+   "updated": "2026-12-02T15:51:36+09:00"
   },
   "325AC0000000226_20290401_508AC0000000002": {
    "amendment_enforcement_comment": null,

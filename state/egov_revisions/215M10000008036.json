@@ -1,5 +1,5 @@
 {
- "checked_on": "2026-12-14",
+ "checked_on": "2026-12-16",
  "law_id": "215M10000008036",
  "revisions": {
   "215M10000008036_20170401_423M60000100132": {
@@ -1302,7 +1302,7 @@
    "law_title": "健康保険法施行規則",
    "mission": "New",
    "repeal_status": "None",
-   "updated": "2026-10-16T10:24:38+09:00"
+   "updated": "2026-12-15T15:54:14+09:00"
   },
   "215M10000008036_20261001_508M60000100144": {
    "amendment_enforcement_comment": null,
@@ -1316,7 +1316,7 @@
    "law_title": "健康保険法施行規則",
    "mission": "New",
    "repeal_status": "None",
-   "updated": "2026-11-11T10:44:30+09:00"
+   "updated": "2026-12-15T15:56:49+09:00"
   },
   "215M10000008036_20261028_508M60000100151": {
    "amendment_enforcement_comment": null,
@@ -1330,7 +1330,7 @@
    "law_title": "健康保険法施行規則",
    "mission": "New",
    "repeal_status": "None",
-   "updated": "2026-12-02T10:08:42+09:00"
+   "updated": "2026-12-15T15:59:35+09:00"
   },
   "215M10000008036_20270801_508M60000100151": {
    "amendment_enforcement_comment": null,
@@ -1344,7 +1344,7 @@
    "law_title": "健康保険法施行規則",
    "mission": "New",
    "repeal_status": "None",
-   "updated": "2026-12-02T10:11:30+09:00"
+   "updated": "2026-12-15T16:01:58+09:00"
   }
  },
  "title": "健康保険法施行規則"

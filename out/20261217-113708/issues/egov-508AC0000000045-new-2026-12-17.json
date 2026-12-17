@@ -1,0 +1,116 @@
+{
+ "key": "egov-508AC0000000045-new-2026-12-17",
+ "title": "[法令] 令和八年法律第四十五号（民法等の一部を改正する法律）：民法に新しい版",
+ "source": "e-Gov 法令API v2（/law_revisions）",
+ "detected_on": "2026-12-17",
+ "summary": [
+  "民法：版 `129AC0000000089_20270601_508AC0000000045` が載った（施行 2027-06-01、UnEnforced、更新 2026-12-17T10:12:56+09:00）"
+ ],
+ "source_urls": [
+  "https://laws.e-gov.go.jp/law/129AC0000000089/20270601_508AC0000000045",
+  "https://laws.e-gov.go.jp/api/2/law_revisions/129AC0000000089"
+ ],
+ "enforcement": [
+  {
+   "label": "民法（129AC0000000089_20270601_508AC0000000045）",
+   "date": "2027-06-01",
+   "note": "状態 UnEnforced"
+  }
+ ],
+ "applicable_years": "未確定（自動では決めない）。\n参考：施行日の年は 2027。",
+ "layers": [
+  {
+   "layer": "parameters",
+   "name": "判定コア：パラメータ（基準額・率・表。施行日・適用開始日つき）",
+   "checked": false,
+   "hint": ""
+  },
+  {
+   "layer": "formulas",
+   "name": "判定コア：計算式・変数（rules/<モジュール>）",
+   "checked": false,
+   "hint": "候補：モジュール personal_deductions, juminzei"
+  },
+  {
+   "layer": "concepts",
+   "name": "概念辞書（concepts.yaml）",
+   "checked": false,
+   "hint": "候補：概念 4 件が定義の条文に引用"
+  },
+  {
+   "layer": "injection",
+   "name": "注入点（市町村・保険者ごとの値）",
+   "checked": false,
+   "hint": ""
+  },
+  {
+   "layer": "ir",
+   "name": "中間表現（スキーマ）",
+   "checked": false,
+   "hint": ""
+  },
+  {
+   "layer": "records",
+   "name": "記録（記録アダプタ・事実台帳・判断台帳）",
+   "checked": false,
+   "hint": ""
+  },
+  {
+   "layer": "output",
+   "name": "出力の整形（様式の欄の対応表）",
+   "checked": false,
+   "hint": ""
+  }
+ ],
+ "candidates": {
+  "modules": [
+   {
+    "module": "personal_deductions",
+    "citations": 3
+   },
+   {
+    "module": "juminzei",
+    "citations": 1
+   }
+  ],
+  "parameters": [],
+  "concepts": [
+   "住民税.未成年者か",
+   "所得税.法律婚",
+   "所得税.判定の時に婚姻をしているか",
+   "所得税.年齢"
+  ],
+  "files": [
+   "rules/juminzei/concepts.yaml",
+   "rules/personal_deductions/concepts.yaml"
+  ]
+ },
+ "details": {
+  "events": [
+   {
+    "kind": "new",
+    "law_id": "129AC0000000089",
+    "revision_id": "129AC0000000089_20270601_508AC0000000045",
+    "revision": {
+     "amendment_law_num": "令和八年法律第四十五号",
+     "amendment_law_title": "民法等の一部を改正する法律",
+     "amendment_promulgate_date": "2026-06-24",
+     "amendment_enforcement_date": "2027-06-01",
+     "amendment_scheduled_enforcement_date": null,
+     "amendment_enforcement_comment": null,
+     "repeal_status": "None",
+     "mission": "New",
+     "amendment_type": "3",
+     "law_title": "民法",
+     "current_revision_status": "UnEnforced",
+     "updated": "2026-12-17T10:12:56+09:00"
+    },
+    "changes": {}
+   }
+  ]
+ },
+ "labels": [
+  "法令の変更",
+  "e-Gov"
+ ]
+}

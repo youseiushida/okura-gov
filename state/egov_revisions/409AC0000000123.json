@@ -1,5 +1,5 @@
 {
- "checked_on": "2026-12-17",
+ "checked_on": "2026-12-18",
  "law_id": "409AC0000000123",
  "revisions": {
   "409AC0000000123_20170401_427AC0000000031": {
@@ -682,11 +682,25 @@
    "amendment_promulgate_date": "2025-12-12",
    "amendment_scheduled_enforcement_date": null,
    "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced",
+   "law_title": "介護保険法",
+   "mission": "New",
+   "repeal_status": "None",
+   "updated": "2026-12-18T10:18:25+09:00"
+  },
+  "409AC0000000123_20261218_508AC0000000098": {
+   "amendment_enforcement_comment": null,
+   "amendment_enforcement_date": "2026-12-18",
+   "amendment_law_num": "令和八年法律第九十八号",
+   "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+   "amendment_promulgate_date": "2026-12-18",
+   "amendment_scheduled_enforcement_date": null,
+   "amendment_type": "3",
    "current_revision_status": "CurrentEnforced",
    "law_title": "介護保険法",
    "mission": "New",
    "repeal_status": "None",
-   "updated": "2026-10-01T19:53:08+09:00"
+   "updated": "2026-12-18T10:18:25+09:00"
   },
   "409AC0000000123_20270401_507AC0000000087": {
    "amendment_enforcement_comment": null,

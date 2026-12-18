@@ -1,0 +1,109 @@
+{
+ "key": "egov-508AC0000000098-new-2026-12-18",
+ "title": "[法令] 令和八年法律第九十八号（法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律）：介護保険法に新しい版",
+ "source": "e-Gov 法令API v2（/law_revisions）",
+ "detected_on": "2026-12-18",
+ "summary": [
+  "介護保険法：版 `409AC0000000123_20261218_508AC0000000098` が載った（施行 2026-12-18、CurrentEnforced、更新 2026-12-18T10:18:25+09:00）"
+ ],
+ "source_urls": [
+  "https://laws.e-gov.go.jp/law/409AC0000000123/20261218_508AC0000000098",
+  "https://laws.e-gov.go.jp/api/2/law_revisions/409AC0000000123"
+ ],
+ "enforcement": [
+  {
+   "label": "介護保険法（409AC0000000123_20261218_508AC0000000098）",
+   "date": "2026-12-18",
+   "note": "状態 CurrentEnforced"
+  }
+ ],
+ "applicable_years": "未確定（自動では決めない）。\n社会保険は、施行日・認定日・年度など規則ごとに軸が違う（docs/hypotheses/20261109_R3-tsutatsu_record-facts-and-monitoring.md H2）。附則・通知の本文で確かめる。\n参考：施行日の年は 2026。",
+ "layers": [
+  {
+   "layer": "parameters",
+   "name": "判定コア：パラメータ（基準額・率・表。施行日・適用開始日つき）",
+   "checked": false,
+   "hint": ""
+  },
+  {
+   "layer": "formulas",
+   "name": "判定コア：計算式・変数（rules/<モジュール>）",
+   "checked": false,
+   "hint": "候補：モジュール kokuho"
+  },
+  {
+   "layer": "concepts",
+   "name": "概念辞書（concepts.yaml）",
+   "checked": false,
+   "hint": "候補：概念 2 件が定義の条文に引用"
+  },
+  {
+   "layer": "injection",
+   "name": "注入点（市町村・保険者ごとの値）",
+   "checked": false,
+   "hint": ""
+  },
+  {
+   "layer": "ir",
+   "name": "中間表現（スキーマ）",
+   "checked": false,
+   "hint": ""
+  },
+  {
+   "layer": "records",
+   "name": "記録（記録アダプタ・事実台帳・判断台帳）",
+   "checked": false,
+   "hint": ""
+  },
+  {
+   "layer": "output",
+   "name": "出力の整形（様式の欄の対応表）",
+   "checked": false,
+   "hint": ""
+  }
+ ],
+ "candidates": {
+  "modules": [
+   {
+    "module": "kokuho",
+    "citations": 2
+   }
+  ],
+  "parameters": [],
+  "concepts": [
+   "国保.介護納付金賦課被保険者である月数",
+   "国保.介護の月割りの月数"
+  ],
+  "files": [
+   "rules/kokuho/concepts.yaml"
+  ]
+ },
+ "details": {
+  "events": [
+   {
+    "kind": "new",
+    "law_id": "409AC0000000123",
+    "revision_id": "409AC0000000123_20261218_508AC0000000098",
+    "revision": {
+     "amendment_law_num": "令和八年法律第九十八号",
+     "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+     "amendment_promulgate_date": "2026-12-18",
+     "amendment_enforcement_date": "2026-12-18",
+     "amendment_scheduled_enforcement_date": null,
+     "amendment_enforcement_comment": null,
+     "repeal_status": "None",
+     "mission": "New",
+     "amendment_type": "3",
+     "law_title": "介護保険法",
+     "current_revision_status": "CurrentEnforced",
+     "updated": "2026-12-18T10:18:25+09:00"
+    },
+    "changes": {}
+   }
+  ]
+ },
+ "labels": [
+  "法令の変更",
+  "e-Gov"
+ ]
+}

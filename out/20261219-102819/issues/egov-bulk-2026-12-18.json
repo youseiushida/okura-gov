@@ -1,0 +1,435 @@
+{
+ "key": "egov-bulk-2026-12-18",
+ "title": "[法令・監視対象外] 2026-12-18 の更新法令データ：関係しうる改正 4 件（消費税法・行政手続における特定の個人を識別するための番号の利用等に関する法律 ほか）",
+ "source": "e-Gov 法令データ一括ダウンロード（更新法令データ 2026-12-18、R081218.csv）",
+ "detected_on": "2026-12-19",
+ "summary": [
+  "改正法令 令和七年法律第七十四号（社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律、公布 令和七年六月二十日）：消費税法・行政手続における特定の個人を識別するための番号の利用等に関する法律・住民基本台帳法",
+  "改正法令 令和七年法律第十三号（所得税法等の一部を改正する法律、公布 令和七年三月三十一日）：消費税法",
+  "改正法令 令和八年法律第三十一号（健康保険法等の一部を改正する法律、公布 令和八年六月五日）：子ども・子育て支援法・行政手続における特定の個人を識別するための番号の利用等に関する法律・独立行政法人医薬品医療機器総合機構法・臨床研究法・感染症の予防及び感染症の患者に対する医療に関する法律・障害者の日常生活及び社会生活を総合的に支援するための法律・児童福祉法・住民基本台帳法",
+  "改正法令 令和八年法律第十二号（所得税法等の一部を改正する法律、公布 令和八年三月三十一日）：消費税法・租税及び社会保険料による負担の軽減のための飲食料品に係る消費税率の臨時的な引下げ及び就業者負担軽減支援金の支給に関する法律",
+  "いずれも判定コアが引用していない法令。関係するかどうかを人が判断し、関係するなら targets.LAW_NAMES と判定コアの出典に足す。"
+ ],
+ "source_urls": [
+  "https://laws.e-gov.go.jp/law/363AC0000000108/20300619_507AC0000000074",
+  "https://laws.e-gov.go.jp/law/425AC0000000027/20300619_507AC0000000074",
+  "https://laws.e-gov.go.jp/law/342AC0000000081/20300619_507AC0000000074",
+  "https://laws.e-gov.go.jp/law/363AC0000000108/20270101_507AC0000000013",
+  "https://laws.e-gov.go.jp/law/424AC0000000065/20270401_508AC0000000031",
+  "https://laws.e-gov.go.jp/law/425AC0000000027/20280604_508AC0000000031",
+  "https://laws.e-gov.go.jp/law/414AC0000000192/20270301_508AC0000000031",
+  "https://laws.e-gov.go.jp/law/429AC0000000016/20270301_508AC0000000031",
+  "https://laws.e-gov.go.jp/law/410AC0000000114/20270401_508AC0000000031",
+  "https://laws.e-gov.go.jp/law/417AC0000000123/20270401_508AC0000000031",
+  "https://laws.e-gov.go.jp/law/322AC0000000164/20270401_508AC0000000031",
+  "https://laws.e-gov.go.jp/law/342AC0000000081/20280604_508AC0000000031",
+  "https://laws.e-gov.go.jp/law/342AC0000000081/20310604_508AC0000000031",
+  "https://laws.e-gov.go.jp/law/363AC0000000108/20270401_508AC0000000012",
+  "https://laws.e-gov.go.jp/law/363AC0000000108/20271001_508AC0000000012",
+  "https://laws.e-gov.go.jp/law/363AC0000000108/20280401_508AC0000000012",
+  "https://laws.e-gov.go.jp/law/508AC0000000102/20280401_508AC0000000012",
+  "https://laws.e-gov.go.jp/bulkdownload?file_section=3&update_date=20261218&only_xml_flag=true"
+ ],
+ "enforcement": [
+  {
+   "label": "消費税法（363AC0000000108）／令和七年法律第七十四号",
+   "date": "2030-06-19",
+   "note": "施行日備考：公布の日から起算して五年を超えない範囲内において政令で定める日。未施行"
+  },
+  {
+   "label": "行政手続における特定の個人を識別するための番号の利用等に関する法律（425AC0000000027）／令和七年法律第七十四号",
+   "date": "2030-06-19",
+   "note": "施行日備考：公布の日から起算して五年を超えない範囲内において政令で定める日。未施行"
+  },
+  {
+   "label": "住民基本台帳法（342AC0000000081）／令和七年法律第七十四号",
+   "date": "2030-06-19",
+   "note": "施行日備考：公布の日から起算して五年を超えない範囲内において政令で定める日。未施行"
+  },
+  {
+   "label": "消費税法（363AC0000000108）／令和七年法律第十三号",
+   "date": "2027-01-01",
+   "note": "未施行"
+  },
+  {
+   "label": "子ども・子育て支援法（424AC0000000065）／令和八年法律第三十一号",
+   "date": "2027-04-01",
+   "note": "未施行"
+  },
+  {
+   "label": "行政手続における特定の個人を識別するための番号の利用等に関する法律（425AC0000000027）／令和八年法律第三十一号",
+   "date": "2028-06-04",
+   "note": "施行日備考：公布の日から起算して二年を超えない範囲内において政令で定める日。未施行"
+  },
+  {
+   "label": "独立行政法人医薬品医療機器総合機構法（414AC0000000192）／令和八年法律第三十一号",
+   "date": "2027-03-01",
+   "note": "未施行"
+  },
+  {
+   "label": "臨床研究法（429AC0000000016）／令和八年法律第三十一号",
+   "date": "2027-03-01",
+   "note": "未施行"
+  },
+  {
+   "label": "感染症の予防及び感染症の患者に対する医療に関する法律（410AC0000000114）／令和八年法律第三十一号",
+   "date": "2027-04-01",
+   "note": "未施行"
+  },
+  {
+   "label": "障害者の日常生活及び社会生活を総合的に支援するための法律（417AC0000000123）／令和八年法律第三十一号",
+   "date": "2027-04-01",
+   "note": "未施行"
+  },
+  {
+   "label": "児童福祉法（322AC0000000164）／令和八年法律第三十一号",
+   "date": "2027-04-01",
+   "note": "未施行"
+  },
+  {
+   "label": "住民基本台帳法（342AC0000000081）／令和八年法律第三十一号",
+   "date": "2028-06-04",
+   "note": "施行日備考：公布の日から起算して二年を超えない範囲内において政令で定める日。未施行"
+  },
+  {
+   "label": "住民基本台帳法（342AC0000000081）／令和八年法律第三十一号",
+   "date": "2031-06-04",
+   "note": "施行日備考：公布の日から起算して五年を超えない範囲内において政令で定める日。未施行"
+  },
+  {
+   "label": "消費税法（363AC0000000108）／令和八年法律第十二号",
+   "date": "2027-04-01",
+   "note": "未施行"
+  },
+  {
+   "label": "消費税法（363AC0000000108）／令和八年法律第十二号",
+   "date": "2027-10-01",
+   "note": "未施行"
+  },
+  {
+   "label": "消費税法（363AC0000000108）／令和八年法律第十二号",
+   "date": "2028-04-01",
+   "note": "未施行"
+  },
+  {
+   "label": "租税及び社会保険料による負担の軽減のための飲食料品に係る消費税率の臨時的な引下げ及び就業者負担軽減支援金の支給に関する法律（508AC0000000102）／令和八年法律第十二号",
+   "date": "2028-04-01",
+   "note": "未施行"
+  }
+ ],
+ "applicable_years": "未確定（自動では決めない）。\n参考：施行日の年は 2027、2028、2030、2031。",
+ "layers": [
+  {
+   "layer": "parameters",
+   "name": "判定コア：パラメータ（基準額・率・表。施行日・適用開始日つき）",
+   "checked": false,
+   "hint": ""
+  },
+  {
+   "layer": "formulas",
+   "name": "判定コア：計算式・変数（rules/<モジュール>）",
+   "checked": false,
+   "hint": ""
+  },
+  {
+   "layer": "concepts",
+   "name": "概念辞書（concepts.yaml）",
+   "checked": false,
+   "hint": ""
+  },
+  {
+   "layer": "injection",
+   "name": "注入点（市町村・保険者ごとの値）",
+   "checked": false,
+   "hint": ""
+  },
+  {
+   "layer": "ir",
+   "name": "中間表現（スキーマ）",
+   "checked": false,
+   "hint": ""
+  },
+  {
+   "layer": "records",
+   "name": "記録（記録アダプタ・事実台帳・判断台帳）",
+   "checked": false,
+   "hint": ""
+  },
+  {
+   "layer": "output",
+   "name": "出力の整形（様式の欄の対応表）",
+   "checked": false,
+   "hint": ""
+  }
+ ],
+ "candidates": {
+  "modules": [],
+  "parameters": [],
+  "concepts": [],
+  "files": []
+ },
+ "details": {
+  "rows": [
+   {
+    "law_type": "法律",
+    "law_num": "昭和六十三年法律第百八号",
+    "law_title": "消費税法",
+    "amendment_law_title": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
+    "amendment_law_num": "令和七年法律第七十四号",
+    "amendment_promulgate_raw": "令和七年六月二十日",
+    "enforcement_raw": "令和十二年六月十九日",
+    "enforcement_date": "2030-06-19",
+    "enforcement_provisional": false,
+    "enforcement_note": "公布の日から起算して五年を超えない範囲内において政令で定める日",
+    "law_id": "363AC0000000108",
+    "url": "https://laws.e-gov.go.jp/law/363AC0000000108/20300619_507AC0000000074",
+    "unenforced": true
+   },
+   {
+    "law_type": "法律",
+    "law_num": "平成二十五年法律第二十七号",
+    "law_title": "行政手続における特定の個人を識別するための番号の利用等に関する法律",
+    "amendment_law_title": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
+    "amendment_law_num": "令和七年法律第七十四号",
+    "amendment_promulgate_raw": "令和七年六月二十日",
+    "enforcement_raw": "令和十二年六月十九日",
+    "enforcement_date": "2030-06-19",
+    "enforcement_provisional": false,
+    "enforcement_note": "公布の日から起算して五年を超えない範囲内において政令で定める日",
+    "law_id": "425AC0000000027",
+    "url": "https://laws.e-gov.go.jp/law/425AC0000000027/20300619_507AC0000000074",
+    "unenforced": true
+   },
+   {
+    "law_type": "法律",
+    "law_num": "昭和四十二年法律第八十一号",
+    "law_title": "住民基本台帳法",
+    "amendment_law_title": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
+    "amendment_law_num": "令和七年法律第七十四号",
+    "amendment_promulgate_raw": "令和七年六月二十日",
+    "enforcement_raw": "令和十二年六月十九日",
+    "enforcement_date": "2030-06-19",
+    "enforcement_provisional": false,
+    "enforcement_note": "公布の日から起算して五年を超えない範囲内において政令で定める日",
+    "law_id": "342AC0000000081",
+    "url": "https://laws.e-gov.go.jp/law/342AC0000000081/20300619_507AC0000000074",
+    "unenforced": true
+   },
+   {
+    "law_type": "法律",
+    "law_num": "昭和六十三年法律第百八号",
+    "law_title": "消費税法",
+    "amendment_law_title": "所得税法等の一部を改正する法律",
+    "amendment_law_num": "令和七年法律第十三号",
+    "amendment_promulgate_raw": "令和七年三月三十一日",
+    "enforcement_raw": "令和九年一月一日",
+    "enforcement_date": "2027-01-01",
+    "enforcement_provisional": false,
+    "enforcement_note": "",
+    "law_id": "363AC0000000108",
+    "url": "https://laws.e-gov.go.jp/law/363AC0000000108/20270101_507AC0000000013",
+    "unenforced": true
+   },
+   {
+    "law_type": "法律",
+    "law_num": "平成二十四年法律第六十五号",
+    "law_title": "子ども・子育て支援法",
+    "amendment_law_title": "健康保険法等の一部を改正する法律",
+    "amendment_law_num": "令和八年法律第三十一号",
+    "amendment_promulgate_raw": "令和八年六月五日",
+    "enforcement_raw": "令和九年四月一日",
+    "enforcement_date": "2027-04-01",
+    "enforcement_provisional": false,
+    "enforcement_note": "",
+    "law_id": "424AC0000000065",
+    "url": "https://laws.e-gov.go.jp/law/424AC0000000065/20270401_508AC0000000031",
+    "unenforced": true
+   },
+   {
+    "law_type": "法律",
+    "law_num": "平成二十五年法律第二十七号",
+    "law_title": "行政手続における特定の個人を識別するための番号の利用等に関する法律",
+    "amendment_law_title": "健康保険法等の一部を改正する法律",
+    "amendment_law_num": "令和八年法律第三十一号",
+    "amendment_promulgate_raw": "令和八年六月五日",
+    "enforcement_raw": "令和十年六月四日",
+    "enforcement_date": "2028-06-04",
+    "enforcement_provisional": false,
+    "enforcement_note": "公布の日から起算して二年を超えない範囲内において政令で定める日",
+    "law_id": "425AC0000000027",
+    "url": "https://laws.e-gov.go.jp/law/425AC0000000027/20280604_508AC0000000031",
+    "unenforced": true
+   },
+   {
+    "law_type": "法律",
+    "law_num": "平成十四年法律第百九十二号",
+    "law_title": "独立行政法人医薬品医療機器総合機構法",
+    "amendment_law_title": "健康保険法等の一部を改正する法律",
+    "amendment_law_num": "令和八年法律第三十一号",
+    "amendment_promulgate_raw": "令和八年六月五日",
+    "enforcement_raw": "令和九年三月一日",
+    "enforcement_date": "2027-03-01",
+    "enforcement_provisional": false,
+    "enforcement_note": "",
+    "law_id": "414AC0000000192",
+    "url": "https://laws.e-gov.go.jp/law/414AC0000000192/20270301_508AC0000000031",
+    "unenforced": true
+   },
+   {
+    "law_type": "法律",
+    "law_num": "平成二十九年法律第十六号",
+    "law_title": "臨床研究法",
+    "amendment_law_title": "健康保険法等の一部を改正する法律",
+    "amendment_law_num": "令和八年法律第三十一号",
+    "amendment_promulgate_raw": "令和八年六月五日",
+    "enforcement_raw": "令和九年三月一日",
+    "enforcement_date": "2027-03-01",
+    "enforcement_provisional": false,
+    "enforcement_note": "",
+    "law_id": "429AC0000000016",
+    "url": "https://laws.e-gov.go.jp/law/429AC0000000016/20270301_508AC0000000031",
+    "unenforced": true
+   },
+   {
+    "law_type": "法律",
+    "law_num": "平成十年法律第百十四号",
+    "law_title": "感染症の予防及び感染症の患者に対する医療に関する法律",
+    "amendment_law_title": "健康保険法等の一部を改正する法律",
+    "amendment_law_num": "令和八年法律第三十一号",
+    "amendment_promulgate_raw": "令和八年六月五日",
+    "enforcement_raw": "令和九年四月一日",
+    "enforcement_date": "2027-04-01",
+    "enforcement_provisional": false,
+    "enforcement_note": "",
+    "law_id": "410AC0000000114",
+    "url": "https://laws.e-gov.go.jp/law/410AC0000000114/20270401_508AC0000000031",
+    "unenforced": true
+   },
+   {
+    "law_type": "法律",
+    "law_num": "平成十七年法律第百二十三号",
+    "law_title": "障害者の日常生活及び社会生活を総合的に支援するための法律",
+    "amendment_law_title": "健康保険法等の一部を改正する法律",
+    "amendment_law_num": "令和八年法律第三十一号",
+    "amendment_promulgate_raw": "令和八年六月五日",
+    "enforcement_raw": "令和九年四月一日",
+    "enforcement_date": "2027-04-01",
+    "enforcement_provisional": false,
+    "enforcement_note": "",
+    "law_id": "417AC0000000123",
+    "url": "https://laws.e-gov.go.jp/law/417AC0000000123/20270401_508AC0000000031",
+    "unenforced": true
+   },
+   {
+    "law_type": "法律",
+    "law_num": "昭和二十二年法律第百六十四号",
+    "law_title": "児童福祉法",
+    "amendment_law_title": "健康保険法等の一部を改正する法律",
+    "amendment_law_num": "令和八年法律第三十一号",
+    "amendment_promulgate_raw": "令和八年六月五日",
+    "enforcement_raw": "令和九年四月一日",
+    "enforcement_date": "2027-04-01",
+    "enforcement_provisional": false,
+    "enforcement_note": "",
+    "law_id": "322AC0000000164",
+    "url": "https://laws.e-gov.go.jp/law/322AC0000000164/20270401_508AC0000000031",
+    "unenforced": true
+   },
+   {
+    "law_type": "法律",
+    "law_num": "昭和四十二年法律第八十一号",
+    "law_title": "住民基本台帳法",
+    "amendment_law_title": "健康保険法等の一部を改正する法律",
+    "amendment_law_num": "令和八年法律第三十一号",
+    "amendment_promulgate_raw": "令和八年六月五日",
+    "enforcement_raw": "令和十年六月四日",
+    "enforcement_date": "2028-06-04",
+    "enforcement_provisional": false,
+    "enforcement_note": "公布の日から起算して二年を超えない範囲内において政令で定める日",
+    "law_id": "342AC0000000081",
+    "url": "https://laws.e-gov.go.jp/law/342AC0000000081/20280604_508AC0000000031",
+    "unenforced": true
+   },
+   {
+    "law_type": "法律",
+    "law_num": "昭和四十二年法律第八十一号",
+    "law_title": "住民基本台帳法",
+    "amendment_law_title": "健康保険法等の一部を改正する法律",
+    "amendment_law_num": "令和八年法律第三十一号",
+    "amendment_promulgate_raw": "令和八年六月五日",
+    "enforcement_raw": "令和十三年六月四日",
+    "enforcement_date": "2031-06-04",
+    "enforcement_provisional": false,
+    "enforcement_note": "公布の日から起算して五年を超えない範囲内において政令で定める日",
+    "law_id": "342AC0000000081",
+    "url": "https://laws.e-gov.go.jp/law/342AC0000000081/20310604_508AC0000000031",
+    "unenforced": true
+   },
+   {
+    "law_type": "法律",
+    "law_num": "昭和六十三年法律第百八号",
+    "law_title": "消費税法",
+    "amendment_law_title": "所得税法等の一部を改正する法律",
+    "amendment_law_num": "令和八年法律第十二号",
+    "amendment_promulgate_raw": "令和八年三月三十一日",
+    "enforcement_raw": "令和九年四月一日",
+    "enforcement_date": "2027-04-01",
+    "enforcement_provisional": false,
+    "enforcement_note": "",
+    "law_id": "363AC0000000108",
+    "url": "https://laws.e-gov.go.jp/law/363AC0000000108/20270401_508AC0000000012",
+    "unenforced": true
+   },
+   {
+    "law_type": "法律",
+    "law_num": "昭和六十三年法律第百八号",
+    "law_title": "消費税法",
+    "amendment_law_title": "所得税法等の一部を改正する法律",
+    "amendment_law_num": "令和八年法律第十二号",
+    "amendment_promulgate_raw": "令和八年三月三十一日",
+    "enforcement_raw": "令和九年十月一日",
+    "enforcement_date": "2027-10-01",
+    "enforcement_provisional": false,
+    "enforcement_note": "",
+    "law_id": "363AC0000000108",
+    "url": "https://laws.e-gov.go.jp/law/363AC0000000108/20271001_508AC0000000012",
+    "unenforced": true
+   },
+   {
+    "law_type": "法律",
+    "law_num": "昭和六十三年法律第百八号",
+    "law_title": "消費税法",
+    "amendment_law_title": "所得税法等の一部を改正する法律",
+    "amendment_law_num": "令和八年法律第十二号",
+    "amendment_promulgate_raw": "令和八年三月三十一日",
+    "enforcement_raw": "令和十年四月一日",
+    "enforcement_date": "2028-04-01",
+    "enforcement_provisional": false,
+    "enforcement_note": "",
+    "law_id": "363AC0000000108",
+    "url": "https://laws.e-gov.go.jp/law/363AC0000000108/20280401_508AC0000000012",
+    "unenforced": true
+   },
+   {
+    "law_type": "法律",
+    "law_num": "令和八年法律第百二号",
+    "law_title": "租税及び社会保険料による負担の軽減のための飲食料品に係る消費税率の臨時的な引下げ及び就業者負担軽減支援金の支給に関する法律",
+    "amendment_law_title": "所得税法等の一部を改正する法律",
+    "amendment_law_num": "令和八年法律第十二号",
+    "amendment_promulgate_raw": "令和八年三月三十一日",
+    "enforcement_raw": "令和十年四月一日",
+    "enforcement_date": "2028-04-01",
+    "enforcement_provisional": false,
+    "enforcement_note": "",
+    "law_id": "508AC0000000102",
+    "url": "https://laws.e-gov.go.jp/law/508AC0000000102/20280401_508AC0000000012",
+    "unenforced": true
+   }
+  ]
+ },
+ "labels": [
+  "法令の変更",
+  "e-Gov",
+  "監視対象外"
+ ]
+}

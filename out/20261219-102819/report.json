@@ -1,0 +1,764 @@
+{
+ "run_at": "2026-12-19T10:28:19+09:00",
+ "okura_monitor": "0.1.0",
+ "sources": [
+  "egov",
+  "bulk",
+  "mhlw",
+  "pages"
+ ],
+ "errors": [],
+ "core_refs": {
+  "files_scanned": 102,
+  "laws": 37,
+  "unresolved_law_names": {}
+ },
+ "egov": [
+  {
+   "law_id": "129AC0000000089",
+   "title": "民法",
+   "status": "checked",
+   "events": {
+    "new": 0,
+    "changed": 0,
+    "touched": 0
+   },
+   "touched": [],
+   "error": null
+  },
+  {
+   "law_id": "135AC1000000050",
+   "title": "明治三十五年法律第五十号（年齢計算ニ関スル法律）",
+   "status": "checked",
+   "events": {
+    "new": 0,
+    "changed": 0,
+    "touched": 0
+   },
+   "touched": [],
+   "error": null
+  },
+  {
+   "law_id": "211AC0000000070",
+   "title": "健康保険法",
+   "status": "checked",
+   "events": {
+    "new": 0,
+    "changed": 0,
+    "touched": 0
+   },
+   "touched": [],
+   "error": null
+  },
+  {
+   "law_id": "215M10000008036",
+   "title": "健康保険法施行規則",
+   "status": "checked",
+   "events": {
+    "new": 0,
+    "changed": 0,
+    "touched": 0
+   },
+   "touched": [],
+   "error": null
+  },
+  {
+   "law_id": "323AC1000000178",
+   "title": "国民の祝日に関する法律",
+   "status": "checked",
+   "events": {
+    "new": 0,
+    "changed": 0,
+    "touched": 0
+   },
+   "touched": [],
+   "error": null
+  },
+  {
+   "law_id": "325AC0000000226",
+   "title": "地方税法",
+   "status": "checked",
+   "events": {
+    "new": 1,
+    "changed": 0,
+    "touched": 3
+   },
+   "touched": [
+    "325AC0000000226_20300619_507AC0000000074",
+    "325AC0000000226_20290624_508AC0000000051",
+    "325AC0000000226_20290401_508AC0000000002"
+   ],
+   "error": null
+  },
+  {
+   "law_id": "325CO0000000245",
+   "title": "地方税法施行令",
+   "status": "checked",
+   "events": {
+    "new": 0,
+    "changed": 0,
+    "touched": 0
+   },
+   "touched": [],
+   "error": null
+  },
+  {
+   "law_id": "328AC0000000245",
+   "title": "私立学校教職員共済法",
+   "status": "checked",
+   "events": {
+    "new": 0,
+    "changed": 0,
+    "touched": 0
+   },
+   "touched": [],
+   "error": null
+  },
+  {
+   "law_id": "329M50000002023",
+   "title": "地方税法施行規則",
+   "status": "checked",
+   "events": {
+    "new": 0,
+    "changed": 0,
+    "touched": 0
+   },
+   "touched": [],
+   "error": null
+  },
+  {
+   "law_id": "332AC0000000026",
+   "title": "租税特別措置法",
+   "status": "checked",
+   "events": {
+    "new": 0,
+    "changed": 0,
+    "touched": 0
+   },
+   "touched": [],
+   "error": null
+  },
+  {
+   "law_id": "332CO0000000043",
+   "title": "租税特別措置法施行令",
+   "status": "checked",
+   "events": {
+    "new": 0,
+    "changed": 0,
+    "touched": 0
+   },
+   "touched": [],
+   "error": null
+  },
+  {
+   "law_id": "332M50000040015",
+   "title": "租税特別措置法施行規則",
+   "status": "checked",
+   "events": {
+    "new": 0,
+    "changed": 0,
+    "touched": 0
+   },
+   "touched": [],
+   "error": null
+  },
+  {
+   "law_id": "333AC0000000128",
+   "title": "国家公務員共済組合法",
+   "status": "checked",
+   "events": {
+    "new": 2,
+    "changed": 0,
+    "touched": 1
+   },
+   "touched": [
+    "333AC0000000128_20261118_508AC0000000082"
+   ],
+   "error": null
+  },
+  {
+   "law_id": "333AC0000000192",
+   "title": "国民健康保険法",
+   "status": "checked",
+   "events": {
+    "new": 0,
+    "changed": 0,
+    "touched": 0
+   },
+   "touched": [],
+   "error": null
+  },
+  {
+   "law_id": "333CO0000000362",
+   "title": "国民健康保険法施行令",
+   "status": "checked",
+   "events": {
+    "new": 0,
+    "changed": 0,
+    "touched": 0
+   },
+   "touched": [],
+   "error": null
+  },
+  {
+   "law_id": "333M50000040054",
+   "title": "国家公務員共済組合法施行規則",
+   "status": "checked",
+   "events": {
+    "new": 0,
+    "changed": 0,
+    "touched": 0
+   },
+   "touched": [],
+   "error": null
+  },
+  {
+   "law_id": "334AC0000000141",
+   "title": "国民年金法",
+   "status": "checked",
+   "events": {
+    "new": 0,
+    "changed": 0,
+    "touched": 0
+   },
+   "touched": [],
+   "error": null
+  },
+  {
+   "law_id": "334CO0000000184",
+   "title": "国民年金法施行令",
+   "status": "checked",
+   "events": {
+    "new": 0,
+    "changed": 0,
+    "touched": 0
+   },
+   "touched": [],
+   "error": null
+  },
+  {
+   "law_id": "335M50000100012",
+   "title": "国民年金法施行規則",
+   "status": "checked",
+   "events": {
+    "new": 0,
+    "changed": 0,
+    "touched": 0
+   },
+   "touched": [],
+   "error": null
+  },
+  {
+   "law_id": "337AC0000000066",
+   "title": "国税通則法",
+   "status": "checked",
+   "events": {
+    "new": 0,
+    "changed": 0,
+    "touched": 0
+   },
+   "touched": [],
+   "error": null
+  },
+  {
+   "law_id": "337AC0000000152",
+   "title": "地方公務員等共済組合法",
+   "status": "checked",
+   "events": {
+    "new": 0,
+    "changed": 0,
+    "touched": 0
+   },
+   "touched": [],
+   "error": null
+  },
+  {
+   "law_id": "337CO0000000135",
+   "title": "国税通則法施行令",
+   "status": "checked",
+   "events": {
+    "new": 0,
+    "changed": 0,
+    "touched": 0
+   },
+   "touched": [],
+   "error": null
+  },
+  {
+   "law_id": "340AC0000000033",
+   "title": "所得税法",
+   "status": "checked",
+   "events": {
+    "new": 0,
+    "changed": 0,
+    "touched": 0
+   },
+   "touched": [],
+   "error": null
+  },
+  {
+   "law_id": "340CO0000000096",
+   "title": "所得税法施行令",
+   "status": "checked",
+   "events": {
+    "new": 0,
+    "changed": 0,
+    "touched": 0
+   },
+   "touched": [],
+   "error": null
+  },
+  {
+   "law_id": "340M50000040011",
+   "title": "所得税法施行規則",
+   "status": "checked",
+   "events": {
+    "new": 0,
+    "changed": 0,
+    "touched": 0
+   },
+   "touched": [],
+   "error": null
+  },
+  {
+   "law_id": "340M50000040015",
+   "title": "減価償却資産の耐用年数等に関する省令",
+   "status": "checked",
+   "events": {
+    "new": 0,
+    "changed": 0,
+    "touched": 0
+   },
+   "touched": [],
+   "error": null
+  },
+  {
+   "law_id": "341CO0000000376",
+   "title": "建国記念の日となる日を定める政令",
+   "status": "checked",
+   "events": {
+    "new": 0,
+    "changed": 0,
+    "touched": 0
+   },
+   "touched": [],
+   "error": null
+  },
+  {
+   "law_id": "363AC0000000091",
+   "title": "行政機関の休日に関する法律",
+   "status": "checked",
+   "events": {
+    "new": 0,
+    "changed": 0,
+    "touched": 0
+   },
+   "touched": [],
+   "error": null
+  },
+  {
+   "law_id": "409AC0000000123",
+   "title": "介護保険法",
+   "status": "checked",
+   "events": {
+    "new": 1,
+    "changed": 0,
+    "touched": 7
+   },
+   "touched": [
+    "409AC0000000123_20290624_508AC0000000051",
+    "409AC0000000123_20281211_507AC0000000087",
+    "409AC0000000123_20280624_508AC0000000051",
+    "409AC0000000123_20271224_508AC0000000051",
+    "409AC0000000123_20270401_508AC0000000051",
+    "409AC0000000123_20270401_508AC0000000031",
+    "409AC0000000123_20270401_507AC0000000087"
+   ],
+   "error": null
+  },
+  {
+   "law_id": "410AC0000000025",
+   "title": "電子計算機を使用して作成する国税関係帳簿書類の保存方法等の特例に関する法律",
+   "status": "checked",
+   "events": {
+    "new": 0,
+    "changed": 0,
+    "touched": 0
+   },
+   "touched": [],
+   "error": null
+  },
+  {
+   "law_id": "410M50000040043",
+   "title": "電子計算機を使用して作成する国税関係帳簿書類の保存方法等の特例に関する法律施行規則",
+   "status": "checked",
+   "events": {
+    "new": 0,
+    "changed": 0,
+    "touched": 0
+   },
+   "touched": [],
+   "error": null
+  },
+  {
+   "law_id": "416CO0000000298",
+   "title": "平成十六年度、平成十七年度、平成十九年度及び平成二十年度の国民年金制度及び厚生年金保険制度並びに国家公務員共済組合制度の改正に伴う厚生労働省関係法令に関する経過措置に関する政令",
+   "status": "checked",
+   "events": {
+    "new": 0,
+    "changed": 0,
+    "touched": 0
+   },
+   "touched": [],
+   "error": null
+  },
+  {
+   "law_id": "417CO0000000092",
+   "title": "国民年金法による改定率の改定等に関する政令",
+   "status": "checked",
+   "events": {
+    "new": 0,
+    "changed": 0,
+    "touched": 0
+   },
+   "touched": [],
+   "error": null
+  },
+  {
+   "law_id": "423AC0000000117",
+   "title": "東日本大震災からの復興のための施策を実施するために必要な財源の確保に関する特別措置法",
+   "status": "checked",
+   "events": {
+    "new": 0,
+    "changed": 0,
+    "touched": 0
+   },
+   "touched": [],
+   "error": null
+  },
+  {
+   "law_id": "426CO0000000353",
+   "title": "政府管掌年金事業等の運営の改善のための国民年金法等の一部を改正する法律の一部の施行に伴う経過措置に関する政令",
+   "status": "checked",
+   "events": {
+    "new": 0,
+    "changed": 0,
+    "touched": 0
+   },
+   "touched": [],
+   "error": null
+  },
+  {
+   "law_id": "431AC0000000003",
+   "title": "森林環境税及び森林環境譲与税に関する法律",
+   "status": "checked",
+   "events": {
+    "new": 0,
+    "changed": 0,
+    "touched": 0
+   },
+   "touched": [],
+   "error": null
+  },
+  {
+   "law_id": "504CO0000000300",
+   "title": "森林環境税及び森林環境譲与税に関する法律施行令",
+   "status": "checked",
+   "events": {
+    "new": 0,
+    "changed": 0,
+    "touched": 0
+   },
+   "touched": [],
+   "error": null
+  }
+ ],
+ "bulk": {
+  "days": [
+   {
+    "date": "2026-12-18",
+    "status": "ok",
+    "http_status": 200,
+    "csv": "R081218.csv",
+    "rows": 332,
+    "provisional_dates": 1,
+    "related_rows": 17,
+    "target_rows": [
+     {
+      "law_id": "409AC0000000123",
+      "law_title": "介護保険法",
+      "revision_id": "409AC0000000123_20270401_507AC0000000087",
+      "enforcement": "2027-04-01",
+      "provisional": false,
+      "in_api_state": true
+     },
+     {
+      "law_id": "409AC0000000123",
+      "law_title": "介護保険法",
+      "revision_id": "409AC0000000123_20281211_507AC0000000087",
+      "enforcement": "2028-12-11",
+      "provisional": false,
+      "in_api_state": true
+     },
+     {
+      "law_id": "325AC0000000226",
+      "law_title": "地方税法",
+      "revision_id": "325AC0000000226_20300619_507AC0000000074",
+      "enforcement": "2030-06-19",
+      "provisional": false,
+      "in_api_state": true
+     },
+     {
+      "law_id": "325AC0000000226",
+      "law_title": "地方税法",
+      "revision_id": "325AC0000000226_20290401_508AC0000000002",
+      "enforcement": "2029-04-01",
+      "provisional": false,
+      "in_api_state": true
+     },
+     {
+      "law_id": "409AC0000000123",
+      "law_title": "介護保険法",
+      "revision_id": "409AC0000000123_20270401_508AC0000000031",
+      "enforcement": "2027-04-01",
+      "provisional": false,
+      "in_api_state": true
+     },
+     {
+      "law_id": "409AC0000000123",
+      "law_title": "介護保険法",
+      "revision_id": "409AC0000000123_20270401_508AC0000000051",
+      "enforcement": "2027-04-01",
+      "provisional": false,
+      "in_api_state": true
+     },
+     {
+      "law_id": "409AC0000000123",
+      "law_title": "介護保険法",
+      "revision_id": "409AC0000000123_20271224_508AC0000000051",
+      "enforcement": "2027-12-24",
+      "provisional": false,
+      "in_api_state": true
+     },
+     {
+      "law_id": "409AC0000000123",
+      "law_title": "介護保険法",
+      "revision_id": "409AC0000000123_20280624_508AC0000000051",
+      "enforcement": "2028-06-24",
+      "provisional": false,
+      "in_api_state": true
+     },
+     {
+      "law_id": "325AC0000000226",
+      "law_title": "地方税法",
+      "revision_id": "325AC0000000226_20290624_508AC0000000051",
+      "enforcement": "2029-06-24",
+      "provisional": false,
+      "in_api_state": true
+     },
+     {
+      "law_id": "409AC0000000123",
+      "law_title": "介護保険法",
+      "revision_id": "409AC0000000123_20290624_508AC0000000051",
+      "enforcement": "2029-06-24",
+      "provisional": false,
+      "in_api_state": true
+     },
+     {
+      "law_id": "325AC0000000226",
+      "law_title": "地方税法",
+      "revision_id": "325AC0000000226_20290101_508AC0000000102",
+      "enforcement": "2029-01-01",
+      "provisional": false,
+      "in_api_state": true
+     },
+     {
+      "law_id": "333AC0000000128",
+      "law_title": "国家公務員共済組合法",
+      "revision_id": "333AC0000000128_20261218_508AC0000000098",
+      "enforcement": "2026-12-18",
+      "provisional": false,
+      "in_api_state": true
+     },
+     {
+      "law_id": "409AC0000000123",
+      "law_title": "介護保険法",
+      "revision_id": "409AC0000000123_20261218_508AC0000000098",
+      "enforcement": "2026-12-18",
+      "provisional": false,
+      "in_api_state": true
+     },
+     {
+      "law_id": "333AC0000000128",
+      "law_title": "国家公務員共済組合法",
+      "revision_id": "333AC0000000128_20280617_508AC0000000098",
+      "enforcement": "2028-06-17",
+      "provisional": false,
+      "in_api_state": true
+     },
+     {
+      "law_id": "409AC0000000123",
+      "law_title": "介護保険法",
+      "revision_id": "409AC0000000123_20280617_508AC0000000098",
+      "enforcement": "2028-06-17",
+      "provisional": false,
+      "in_api_state": true
+     }
+    ],
+    "error": null
+   }
+  ],
+  "status": "checked",
+  "cursor": "2026-12-18"
+ },
+ "mhlw": {
+  "url": "https://www.mhlw.go.jp/hourei/new/tsuchi/newindex.html",
+  "status": "checked",
+  "items": 99,
+  "removed": 0,
+  "new": [
+   {
+    "title": "アテゾリズマブ（遺伝子組換え）製剤の最適使用推進ガイドライン（膀胱癌）について（令和８年12月18日医薬薬審発1218第１号）",
+    "department": "医薬局",
+    "section": "医薬局医薬品審査管理課 医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法関係",
+    "relevant": false,
+    "url": "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261218I0010.pdf"
+   },
+   {
+    "title": "ペムブロリズマブ（遺伝子組換え）製剤及びペムブロリズマブ（遺伝子組換え）・ベラヒアルロニダーゼ アルファ（遺伝子組換え）製剤の最適使用推進ガイドライン（尿路上皮癌）の一部改正について（令和８年12月18日医薬薬審発1218第２号）",
+    "department": "医薬局",
+    "section": "医薬局医薬品審査管理課 医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法関係",
+    "relevant": false,
+    "url": "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261218I0020.pdf"
+   },
+   {
+    "title": "アベルマブ（遺伝子組換え）製剤の最適使用推進ガイドライン（腎細胞癌及び尿路上皮癌）の簡略版への切替えについて（令和８年12月18日医薬薬審発1218第３号）",
+    "department": "医薬局",
+    "section": "医薬局医薬品審査管理課 医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法関係",
+    "relevant": false,
+    "url": "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261218I0030.pdf"
+   },
+   {
+    "title": "第十九改正日本薬局方の制定に伴う医薬品等の承認申請等に関する質疑応答集（Ｑ＆Ａ）について（令和８年12月17日事務連絡）",
+    "department": "医薬局",
+    "section": "医薬局医薬品審査管理課 医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法関係",
+    "relevant": false,
+    "url": "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261218I0040.pdf"
+   },
+   {
+    "title": "新医薬品として承認された医薬品について（令和８年12月18日事務連絡）",
+    "department": "医薬局",
+    "section": "医薬局医薬品審査管理課 医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法関係",
+    "relevant": false,
+    "url": "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261218I0050.pdf"
+   },
+   {
+    "title": "ジゴキシンキットに係る添付文書の自主点検等について（令和８年12月16日医薬安発1216第１号）",
+    "department": "医薬局",
+    "section": "医薬局医薬安全対策課 医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法関係",
+    "relevant": false,
+    "url": "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261218I0060.pdf"
+   },
+   {
+    "title": "テクリスタマブ（遺伝子組換え）製剤の使用に当たっての留意事項について（令和８年12月18日医薬薬審発1218第４号）",
+    "department": "医薬局",
+    "section": "医薬局医薬品審査管理課 医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法関係",
+    "relevant": false,
+    "url": "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261218I0070.pdf"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "id": "nta_news",
+   "url": "https://www.nta.go.jp/information/news/index.htm",
+   "status": "changed",
+   "http_status": 200,
+   "added": 2,
+   "removed": 0,
+   "matched": 0,
+   "note": null,
+   "error": null
+  },
+  {
+   "id": "nta_shotoku_kaisei",
+   "url": "https://www.nta.go.jp/law/tsutatsu/kihon/shotoku/kaisei/kaisei_a.htm",
+   "status": "not_modified",
+   "http_status": 304,
+   "added": 0,
+   "removed": 0,
+   "matched": 0,
+   "note": null,
+   "error": null
+  },
+  {
+   "id": "nta_gensen_index",
+   "url": "https://www.nta.go.jp/users/gensen/index.htm",
+   "status": "changed",
+   "http_status": 200,
+   "added": 4,
+   "removed": 2,
+   "matched": 4,
+   "note": null,
+   "error": null
+  },
+  {
+   "id": "nenkin_allnews",
+   "url": "https://www.nenkin.go.jp/allNewsList.html",
+   "status": "changed",
+   "http_status": 200,
+   "added": 8,
+   "removed": 8,
+   "matched": 0,
+   "note": null,
+   "error": null
+  }
+ ],
+ "targets": {
+  "egov_laws": 37,
+  "bulk_csv": 1,
+  "mhlw_new_notices": 1,
+  "pages": 4
+ },
+ "issues": [
+  {
+   "key": "egov-508AC0000000098-new-2026-12-19",
+   "title": "[法令] 令和八年法律第九十八号（法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律）：国家公務員共済組合法・介護保険法に新しい版"
+  },
+  {
+   "key": "egov-508AC0000000102-new-2026-12-19",
+   "title": "[法令] 令和八年法律第百二号（租税及び社会保険料による負担の軽減のための飲食料品に係る消費税率の臨時的な引下げ及び就業者負担軽減支援金の支給に関する法律）：地方税法に新しい版"
+  },
+  {
+   "key": "egov-bulk-2026-12-18",
+   "title": "[法令・監視対象外] 2026-12-18 の更新法令データ：関係しうる改正 4 件（消費税法・行政手続における特定の個人を識別するための番号の利用等に関する法律 ほか）"
+  },
+  {
+   "key": "page-nta_gensen_index-2026-12-19",
+   "title": "[国税庁] 源泉徴収義務者向けの新着・税制改正：更新"
+  }
+ ],
+ "requests": 43,
+ "github": [
+  {
+   "key": "egov-508AC0000000098-new-2026-12-19",
+   "status": "posted",
+   "url": "https://github.com/youseiushida/okura-gov/issues/38"
+  },
+  {
+   "key": "egov-508AC0000000102-new-2026-12-19",
+   "status": "posted",
+   "url": "https://github.com/youseiushida/okura-gov/issues/39"
+  },
+  {
+   "key": "egov-bulk-2026-12-18",
+   "status": "posted",
+   "url": "https://github.com/youseiushida/okura-gov/issues/40"
+  },
+  {
+   "key": "page-nta_gensen_index-2026-12-19",
+   "status": "posted",
+   "url": "https://github.com/youseiushida/okura-gov/issues/41"
+  }
+ ]
+}

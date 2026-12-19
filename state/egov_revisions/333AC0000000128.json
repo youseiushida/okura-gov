@@ -1,5 +1,5 @@
 {
- "checked_on": "2026-12-18",
+ "checked_on": "2026-12-19",
  "law_id": "333AC0000000128",
  "revisions": {
   "333AC0000000128_20170401_427AC0000000059": {
@@ -794,11 +794,25 @@
    "amendment_promulgate_date": "2026-11-18",
    "amendment_scheduled_enforcement_date": null,
    "amendment_type": "3",
+   "current_revision_status": "PreviousEnforced",
+   "law_title": "国家公務員共済組合法",
+   "mission": "New",
+   "repeal_status": "None",
+   "updated": "2026-12-18T12:13:32+09:00"
+  },
+  "333AC0000000128_20261218_508AC0000000098": {
+   "amendment_enforcement_comment": null,
+   "amendment_enforcement_date": "2026-12-18",
+   "amendment_law_num": "令和八年法律第九十八号",
+   "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+   "amendment_promulgate_date": "2026-12-18",
+   "amendment_scheduled_enforcement_date": null,
+   "amendment_type": "3",
    "current_revision_status": "CurrentEnforced",
    "law_title": "国家公務員共済組合法",
    "mission": "New",
    "repeal_status": "None",
-   "updated": "2026-11-18T10:36:31+09:00"
+   "updated": "2026-12-18T12:13:32+09:00"
   },
   "333AC0000000128_20270301_508AC0000000031": {
    "amendment_enforcement_comment": null,
@@ -925,6 +939,20 @@
    "mission": "New",
    "repeal_status": "None",
    "updated": "2026-11-18T12:13:07+09:00"
+  },
+  "333AC0000000128_20280617_508AC0000000098": {
+   "amendment_enforcement_comment": "法人等の実質的支配者に係る情報の把握等に関する法律（令和八年法律第九十七号）の施行の日",
+   "amendment_enforcement_date": "2028-06-17",
+   "amendment_law_num": "令和八年法律第九十八号",
+   "amendment_law_title": "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律",
+   "amendment_promulgate_date": "2026-12-18",
+   "amendment_scheduled_enforcement_date": "2028-06-17",
+   "amendment_type": "3",
+   "current_revision_status": "UnEnforced",
+   "law_title": "国家公務員共済組合法",
+   "mission": "New",
+   "repeal_status": "None",
+   "updated": "2026-12-18T12:24:09+09:00"
   },
   "333AC0000000128_20280901_507AC0000000074": {
    "amendment_enforcement_comment": null,

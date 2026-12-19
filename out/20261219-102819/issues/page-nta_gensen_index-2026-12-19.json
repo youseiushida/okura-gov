@@ -1,0 +1,86 @@
+{
+ "key": "page-nta_gensen_index-2026-12-19",
+ "title": "[国税庁] 源泉徴収義務者向けの新着・税制改正：更新",
+ "source": "国税庁の一覧ページ（条件付き取得とテキストの比較）",
+ "detected_on": "2026-12-19",
+ "summary": [
+  "本文のテキストが変わった（足された行 4、消えた行 2）",
+  "監視の語を含む足された行：",
+  "  - 令和９年版源泉徴収のあらまし（令和8年12月18日）",
+  "  - 令和９年版源泉徴収のしかた（令和8年12月18日）",
+  "  - 令和９年版源泉徴収のしかた",
+  "  - 令和９年版源泉徴収のあらまし"
+ ],
+ "source_urls": [
+  "https://www.nta.go.jp/users/gensen/index.htm"
+ ],
+ "enforcement": [],
+ "applicable_years": "未確定（リンク先の資料で確かめる）",
+ "layers": [
+  {
+   "layer": "parameters",
+   "name": "判定コア：パラメータ（基準額・率・表。施行日・適用開始日つき）",
+   "checked": false,
+   "hint": ""
+  },
+  {
+   "layer": "formulas",
+   "name": "判定コア：計算式・変数（rules/<モジュール>）",
+   "checked": false,
+   "hint": ""
+  },
+  {
+   "layer": "concepts",
+   "name": "概念辞書（concepts.yaml）",
+   "checked": false,
+   "hint": ""
+  },
+  {
+   "layer": "injection",
+   "name": "注入点（市町村・保険者ごとの値）",
+   "checked": false,
+   "hint": ""
+  },
+  {
+   "layer": "ir",
+   "name": "中間表現（スキーマ）",
+   "checked": false,
+   "hint": ""
+  },
+  {
+   "layer": "records",
+   "name": "記録（記録アダプタ・事実台帳・判断台帳）",
+   "checked": false,
+   "hint": ""
+  },
+  {
+   "layer": "output",
+   "name": "出力の整形（様式の欄の対応表）",
+   "checked": false,
+   "hint": ""
+  }
+ ],
+ "candidates": {
+  "modules": [],
+  "parameters": [],
+  "concepts": [],
+  "files": []
+ },
+ "details": {
+  "added": [
+   "令和９年版源泉徴収のあらまし（令和8年12月18日）",
+   "令和９年版源泉徴収のしかた（令和8年12月18日）",
+   "令和９年版源泉徴収のしかた",
+   "令和９年版源泉徴収のあらまし"
+  ],
+  "removed": [
+   "令和８年版源泉徴収のあらまし（令和７年12月12日）",
+   "令和８年版源泉徴収のしかた（令和７年12月12日）"
+  ],
+  "keywords": []
+ },
+ "labels": [
+  "通達・案内の変更",
+  "国税庁"
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "checked_on": "2026-12-18",
+ "checked_on": "2026-12-19",
  "law_id": "325AC0000000226",
  "revisions": {
   "325AC0000000226_20170401_427AC0000000047": {
@@ -3208,6 +3208,20 @@
    "repeal_status": "None",
    "updated": "2026-12-02T15:51:36+09:00"
   },
+  "325AC0000000226_20290101_508AC0000000102": {
+   "amendment_enforcement_comment": null,
+   "amendment_enforcement_date": "2029-01-01",
+   "amendment_law_num": "令和八年法律第百二号",
+   "amendment_law_title": "租税及び社会保険料による負担の軽減のための飲食料品に係る消費税率の臨時的な引下げ及び就業者負担軽減支援金の支給に関する法律",
+   "amendment_promulgate_date": "2026-12-18",
+   "amendment_scheduled_enforcement_date": null,
+   "amendment_type": "3",
+   "current_revision_status": "UnEnforced",
+   "law_title": "地方税法",
+   "mission": "New",
+   "repeal_status": "None",
+   "updated": "2026-12-18T10:19:22+09:00"
+  },
   "325AC0000000226_20290401_508AC0000000002": {
    "amendment_enforcement_comment": null,
    "amendment_enforcement_date": "2029-04-01",
@@ -3220,7 +3234,7 @@
    "law_title": "地方税法",
    "mission": "New",
    "repeal_status": "None",
-   "updated": "2026-12-08T11:22:18+09:00"
+   "updated": "2026-12-18T11:06:55+09:00"
   },
   "325AC0000000226_20290624_508AC0000000051": {
    "amendment_enforcement_comment": "公布の日から起算して三年を超えない範囲内において政令で定める日",
@@ -3234,7 +3248,7 @@
    "law_title": "地方税法",
    "mission": "New",
    "repeal_status": "None",
-   "updated": "2026-12-08T11:23:32+09:00"
+   "updated": "2026-12-18T12:08:48+09:00"
   },
   "325AC0000000226_20300619_507AC0000000074": {
    "amendment_enforcement_comment": "公布の日から起算して五年を超えない範囲内において政令で定める日",
@@ -3248,7 +3262,7 @@
    "law_title": "地方税法",
    "mission": "New",
    "repeal_status": "None",
-   "updated": "2026-12-08T11:24:49+09:00"
+   "updated": "2026-12-18T13:03:31+09:00"
   }
  },
  "title": "地方税法"

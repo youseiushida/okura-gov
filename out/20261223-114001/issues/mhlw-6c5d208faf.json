@@ -1,0 +1,165 @@
+{
+ "key": "mhlw-6c5d208faf",
+ "title": "[通知] 精神疾患と他の精神疾患が併存する場合の取扱いについて（令和８年12月21日事務連絡）",
+ "source": "厚生労働省 法令等データベース「登載準備中の新着通知」",
+ "detected_on": "2026-12-23",
+ "summary": [
+  "年金局（年金局事業管理課 国民年金法関係、厚生年金保険法関係）に 2026-12-22 掲載。発出日 2026-12-21、番号 事務連絡",
+  "登載準備中のコーナーの PDF は、データベースへの登載後に URL が消える（R3 実測 §2-5）。原文はデータベースの t_doc で引き直し、docs/public-sources に記録する。"
+ ],
+ "source_urls": [
+  "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261222T0110.pdf",
+  "https://www.mhlw.go.jp/hourei/new/tsuchi/new.html"
+ ],
+ "enforcement": [
+  {
+   "label": "通知",
+   "date": null,
+   "note": "適用日は通知の本文で確かめる"
+  }
+ ],
+ "applicable_years": "未確定（自動では決めない）。\n社会保険は、施行日・認定日・年度など規則ごとに軸が違う（docs/hypotheses/20261109_R3-tsutatsu_record-facts-and-monitoring.md H2）。附則・通知の本文で確かめる。\n参考：施行日の年は 2026。",
+ "layers": [
+  {
+   "layer": "parameters",
+   "name": "判定コア：パラメータ（基準額・率・表。施行日・適用開始日つき）",
+   "checked": false,
+   "hint": "候補：このパラメータ 12 件が出典に引用"
+  },
+  {
+   "layer": "formulas",
+   "name": "判定コア：計算式・変数（rules/<モジュール>）",
+   "checked": false,
+   "hint": "候補：モジュール hifuyosha, kokunen, juminzei, other_deductions"
+  },
+  {
+   "layer": "concepts",
+   "name": "概念辞書（concepts.yaml）",
+   "checked": false,
+   "hint": "候補：概念 33 件が定義の条文に引用"
+  },
+  {
+   "layer": "injection",
+   "name": "注入点（市町村・保険者ごとの値）",
+   "checked": false,
+   "hint": ""
+  },
+  {
+   "layer": "ir",
+   "name": "中間表現（スキーマ）",
+   "checked": false,
+   "hint": ""
+  },
+  {
+   "layer": "records",
+   "name": "記録（記録アダプタ・事実台帳・判断台帳）",
+   "checked": false,
+   "hint": ""
+  },
+  {
+   "layer": "output",
+   "name": "出力の整形（様式の欄の対応表）",
+   "checked": false,
+   "hint": ""
+  }
+ ],
+ "candidates": {
+  "modules": [
+   {
+    "module": "hifuyosha",
+    "citations": 39
+   },
+   {
+    "module": "kokunen",
+    "citations": 3
+   },
+   {
+    "module": "juminzei",
+    "citations": 2
+   },
+   {
+    "module": "other_deductions",
+    "citations": 1
+   }
+  ],
+  "parameters": [
+   "健保.事業主の証明.連続の回数の上限",
+   "健保.労働契約による判定.適用開始日",
+   "健保.労働契約による判定.契約期間の年数",
+   "健保.夫婦共同扶養.届出による差の割合.分子",
+   "健保.生計維持の比較.同一の世帯の収入の割合.分子",
+   "健保.被扶養者の収入の基準額.健康保険.原則",
+   "健保.被扶養者の収入の基準額.健康保険.19歳以上23歳未満.額",
+   "健保.被扶養者の収入の基準額.健康保険.19歳以上23歳未満.適用開始日",
+   "健保.被扶養者の収入の基準額.健康保険.60歳以上又は障害者",
+   "健保.被扶養者の年齢の区分.60歳以上",
+   "健保.被扶養者の年齢の区分.19歳以上",
+   "健保.被扶養者の年齢の区分.23歳未満"
+  ],
+  "concepts": [
+   "健保.判定日",
+   "健保.判定日の年齢",
+   "健保.判定日の属する年の12月31日の年齢",
+   "健保.障害を支給事由とする給付の受給要件に該当する程度の障害を有するか",
+   "健保.国内居住の要件を満たすか",
+   "健保.同一の世帯に属するか",
+   "健保.被保険者の配偶者か",
+   "健保.収入の見込みによる年間収入",
+   "健保.労働契約による判定を使うか",
+   "健保.労働契約による年間収入",
+   "健保.被保険者本人の年間収入の見込み",
+   "健保.援助の見込み額",
+   "健保.別居の仕送りの基準の型",
+   "健保.主たる扶養者でないか",
+   "健保.被保険者が生計維持の中心的役割を果たすか",
+   "健保.年間収入",
+   "健保.収入の基準額",
+   "健保.配偶者の収入の基準額",
+   "健保.同一の世帯の収入の割合",
+   "健保.被保険者の年間収入",
+   "健保.援助による収入額",
+   "健保.同一の世帯の比較の基準額",
+   "健保.仕送りの基準の下限額",
+   "健保.年間収入が収入の基準額未満か",
+   "健保.年間収入が同一の世帯の比較の基準額未満か",
+   "健保.援助による収入額が仕送りの基準の下限額以上か",
+   "健保.主として被保険者により生計を維持するか",
+   "住民税.非課税の判定で寡婦に当たるか",
+   "住民税.扶養費の一部を負担しているか",
+   "国年.第2号被保険者の年間収入",
+   "国年.第2号被保険者と同一の世帯に属するか",
+   "国年.第2号被保険者からの援助による収入額",
+   "所得税.医療費通知に記載された医療費の額"
+  ],
+  "files": [
+   "rules/hifuyosha/parameters/健保/事業主の証明.yaml",
+   "rules/hifuyosha/parameters/健保/労働契約による判定.yaml",
+   "rules/hifuyosha/parameters/健保/夫婦共同扶養.yaml",
+   "rules/hifuyosha/parameters/健保/生計維持の比較.yaml",
+   "rules/hifuyosha/parameters/健保/被扶養者の収入の基準額.yaml",
+   "rules/hifuyosha/parameters/健保/被扶養者の年齢の区分.yaml",
+   "rules/hifuyosha/concepts.yaml",
+   "rules/juminzei/concepts.yaml",
+   "rules/kokunen/concepts.yaml",
+   "rules/other_deductions/concepts.yaml"
+  ],
+  "match": "通知を引用する出典の全部（番号で絞れなかった）"
+ },
+ "details": {
+  "notice": {
+   "key": "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261222T0110.pdf",
+   "department": "年金局",
+   "posted": "2026-12-22",
+   "title": "精神疾患と他の精神疾患が併存する場合の取扱いについて（令和８年12月21日事務連絡）",
+   "url": "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261222T0110.pdf",
+   "section": "年金局事業管理課 国民年金法関係、厚生年金保険法関係",
+   "issued": "2026-12-21",
+   "number": "事務連絡",
+   "attachments": []
+  }
+ },
+ "labels": [
+  "通知の変更",
+  "厚労省"
+ ]
+}

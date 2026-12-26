@@ -1,6 +1,6 @@
 {
  "etag": null,
- "items": 127,
+ "items": 130,
  "keys": [
   "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261022I0010.pdf",
   "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261023I0020.pdf",
@@ -128,7 +128,10 @@
   "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261224I0060.pdf",
   "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261224I0070.pdf",
   "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261224S0010.pdf",
-  "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261224S0020.pdf"
+  "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261224S0020.pdf",
+  "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261225I0010.pdf",
+  "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261225I0020.pdf",
+  "https://www.mhlw.go.jp/hourei/doc/tsuchi/T261225S0030.pdf"
  ],
- "last_modified": "Thu, 24 Dec 2026 03:06:38 GMT"
+ "last_modified": "Thu, 24 Dec 2026 09:47:08 GMT"
 }

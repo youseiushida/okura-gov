@@ -1,5 +1,5 @@
 {
- "checked_on": "2026-12-29",
+ "checked_on": "2026-12-30",
  "law_id": "325CO0000000245",
  "revisions": {
   "325CO0000000245_20170401_429CO0000000118": {
@@ -1858,11 +1858,11 @@
    "amendment_promulgate_date": "2026-03-31",
    "amendment_scheduled_enforcement_date": null,
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced",
+   "current_revision_status": "PreviousEnforced",
    "law_title": "地方税法施行令",
    "mission": "New",
    "repeal_status": "None",
-   "updated": "2026-12-11T00:01:26+09:00"
+   "updated": "2026-12-30T00:01:22+09:00"
   },
   "325CO0000000245_20261230_508CO0000000251": {
    "amendment_enforcement_comment": null,
@@ -1872,11 +1872,11 @@
    "amendment_promulgate_date": "2026-08-07",
    "amendment_scheduled_enforcement_date": null,
    "amendment_type": "3",
-   "current_revision_status": "UnEnforced",
+   "current_revision_status": "CurrentEnforced",
    "law_title": "地方税法施行令",
    "mission": "New",
    "repeal_status": "None",
-   "updated": "2026-12-09T11:43:09+09:00"
+   "updated": "2026-12-30T00:01:22+09:00"
   },
   "325CO0000000245_20270101_506CO0000000138": {
    "amendment_enforcement_comment": null,

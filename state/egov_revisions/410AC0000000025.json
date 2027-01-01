@@ -1,5 +1,5 @@
 {
- "checked_on": "2026-12-31",
+ "checked_on": "2027-01-01",
  "law_id": "410AC0000000025",
  "revisions": {
   "410AC0000000025_20070930_419AC0000000006": {
@@ -108,11 +108,11 @@
    "amendment_promulgate_date": "2025-03-31",
    "amendment_scheduled_enforcement_date": null,
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced",
+   "current_revision_status": "PreviousEnforced",
    "law_title": "電子計算機を使用して作成する国税関係帳簿書類の保存方法等の特例に関する法律",
    "mission": "New",
    "repeal_status": "None",
-   "updated": "2025-04-01T15:05:48+09:00"
+   "updated": "2027-01-01T01:52:38+09:00"
   },
   "410AC0000000025_20270101_507AC0000000013": {
    "amendment_enforcement_comment": null,
@@ -122,11 +122,11 @@
    "amendment_promulgate_date": "2025-03-31",
    "amendment_scheduled_enforcement_date": null,
    "amendment_type": "3",
-   "current_revision_status": "UnEnforced",
+   "current_revision_status": "CurrentEnforced",
    "law_title": "電子計算機を使用して作成する国税関係帳簿書類の保存方法等の特例に関する法律",
    "mission": "New",
    "repeal_status": "None",
-   "updated": "2025-04-01T15:08:45+09:00"
+   "updated": "2027-01-01T01:52:38+09:00"
   }
  },
  "title": "電子計算機を使用して作成する国税関係帳簿書類の保存方法等の特例に関する法律"

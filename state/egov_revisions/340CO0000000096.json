@@ -1,5 +1,5 @@
 {
- "checked_on": "2026-12-31",
+ "checked_on": "2027-01-01",
  "law_id": "340CO0000000096",
  "revisions": {
   "340CO0000000096_20170401_428CO0000000353": {
@@ -836,11 +836,11 @@
    "amendment_promulgate_date": "2026-03-31",
    "amendment_scheduled_enforcement_date": null,
    "amendment_type": "3",
-   "current_revision_status": "CurrentEnforced",
+   "current_revision_status": "PreviousEnforced",
    "law_title": "所得税法施行令",
    "mission": "New",
    "repeal_status": "None",
-   "updated": "2026-12-01T00:32:12+09:00"
+   "updated": "2027-01-01T01:15:03+09:00"
   },
   "340CO0000000096_20270101_508CO0000000093": {
    "amendment_enforcement_comment": null,
@@ -850,11 +850,11 @@
    "amendment_promulgate_date": "2026-03-31",
    "amendment_scheduled_enforcement_date": null,
    "amendment_type": "3",
-   "current_revision_status": "UnEnforced",
+   "current_revision_status": "CurrentEnforced",
    "law_title": "所得税法施行令",
    "mission": "New",
    "repeal_status": "None",
-   "updated": "2026-09-08T13:11:46+09:00"
+   "updated": "2027-01-01T01:15:03+09:00"
   },
   "340CO0000000096_20270722_508CO0000000093": {
    "amendment_enforcement_comment": "金融商品取引法及び資金決済に関する法律の一部を改正する法律（令和八年法律第六十四号）の施行の日",
